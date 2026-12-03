@@ -413,8 +413,6 @@ git_repositories:
     dest: ansible-playbook-keepalived
   - repo: ssh://git@github.com/robertdebock/ansible-playbook-libvirt.git
     dest: ansible-playbook-libvirt
-  - repo: ssh://git@github.com/robertdebock/ansible-playbook-mylucie.git
-    dest: ansible-playbook-mylucie
   - repo: ssh://git@github.com/robertdebock/ansible-playbook-nextcloud.git
     dest: ansible-playbook-nextcloud
   - repo: ssh://git@github.com/robertdebock/ansible-playbook-nomad.git
